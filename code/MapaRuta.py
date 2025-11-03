@@ -1,4 +1,3 @@
-# code/MapaRuta.py
 import folium
 from folium.plugins import AntPath
 import openrouteservice
