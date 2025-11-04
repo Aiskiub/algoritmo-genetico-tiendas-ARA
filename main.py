@@ -9,9 +9,9 @@ if str(BASE_DIR) not in sys.path:
     sys.path.insert(0, str(BASE_DIR))
 
 # Importar módulos como paquete (requiere code/__init__.py)
-from code.MatrizDistancias import calcular_matriz_distancias
-from code.AG import algoritmo_chu_beasley, crear_poblacion, distancia_total
-from code.MapaRuta import generar_mapa
+from src.MatrizDistancias import calcular_matriz_distancias
+from src.AG import algoritmo_chu_beasley, crear_poblacion, distancia_total
+from src.MapaRuta import generar_mapa
 
 # =====================================================
 # CONFIGURACIÓN DEL ALGORITMO
